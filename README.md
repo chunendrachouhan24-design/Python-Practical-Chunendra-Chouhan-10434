@@ -1,4 +1,4 @@
-# Python-Practical-Chunendra-Chouhan---10434
+# Python-Practical-Chunendra-Chouhan-10434
 
 # Student Details
 Name: Chunendra Chouhan
